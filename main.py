@@ -18,10 +18,10 @@ class Fragments:
 
 
 FRAGMENTS = Fragments(
-    opening="Nek, saya menjaga dapur raksasa milik orang lain",
-    duty="lewat komputer dari jauh",
-    trouble="kalau kompornya mati tengah malam, saya dibangunkan menyalakannya lagi",
-    punchline="padahal belum makan",
+    opening="Grandma, I keep strangers' giant kitchens cooking",
+    duty="from my couch",
+    trouble="when their stove dies at 3am, I'm woken in pajamas",
+    punchline="to relight it, unfed",
 )
 
 
